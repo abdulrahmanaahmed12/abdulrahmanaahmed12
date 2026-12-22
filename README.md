@@ -1,6 +1,8 @@
 # Hi, I'm Abdulrahman
 
-**Data analyst and AI & software developer from Bahrain.**
+**AI Engineer from Bahrain.**  
+Software · Data · AI
+
 I like work that gives people their time back.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/abdulrahman-ahmed12)
