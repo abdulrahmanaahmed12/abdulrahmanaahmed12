@@ -13,7 +13,7 @@ I like work that gives people their time back.
 | [**Newsletter Agent**](https://github.com/abdulrahmanaahmed12/newsletter-agent-showcase) | Weekly news research on the Gulf: from 3–5 hours to about 12 minutes. | Node.js, Express, Claude API |
 | [**Qayd**](https://github.com/abdulrahmanaahmed12/qayd-showcase) | Attendance by face recognition for university classes, in Arabic and English. | Python, Flask, OpenCV |
 | [**Career World**](https://github.com/abdulrahmanaahmed12/career-world-showcase) | A live website about jobs in Bahrain (careerworld.bh). I worked on its data. | Python, Power BI, Excel |
-| [**N3rbha**](https://github.com/abdulrahmanaahmed12/n3rbha-showcase) | Tech content in Gulf Arabic, in my own voice. | Content creation |
+| [**N3rbha**](https://github.com/abdulrahmanaahmed12/n3rbha-showcase) | Tech made simple, in Gulf Arabic. | Content creation |
 | [**App Market Study**](https://github.com/abdulrahmanaahmed12/app-market-showcase) | A study of over 16,000 apps from the App Store and Google Play. | Python, Pandas, Power BI |
 | [**US Wind Turbine Study**](https://github.com/abdulrahmanaahmed12/wind-turbines-showcase) | A study of over 71,500 wind turbines in 50 states. | Python, Power BI |
 | [**Clinic Website**](https://github.com/abdulrahmanaahmed12/clinic-showcase) | Booking, doctor pages and patient records in one place. | PHP, HTML, CSS |
